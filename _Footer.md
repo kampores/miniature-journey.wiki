@@ -4,5 +4,5 @@
 
 ### CPS
 
-Cyber Physical System 의 약자로 Industry 4.0의 주요 개념이다
+Cyber Physical System 의 약자로 가상환경과 물리환경이 결합한 Industry 4.0의 주요 개념이다
 
